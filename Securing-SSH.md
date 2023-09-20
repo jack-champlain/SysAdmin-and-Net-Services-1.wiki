@@ -1,0 +1,1 @@
+you open the etc/ssh/sshd_config file and make sure to uncomment the line, SecureRootLogin and change the value of yes to no.
