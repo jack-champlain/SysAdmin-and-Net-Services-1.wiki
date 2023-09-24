@@ -8,7 +8,9 @@ after this we changed the ip on our wks01 to dynamic routing
 to change default lease time edit dhcpd.conf file and add max and default lease time in conf file
 
 
-domain server
+domain name server-system that contains the processes to convert host and domain names into ip through your local network on the internet
+subnet mask-number that determines the network vs host address in a ip address
+dhcp client-connects to the network and what communicates with the server
 
 
 
