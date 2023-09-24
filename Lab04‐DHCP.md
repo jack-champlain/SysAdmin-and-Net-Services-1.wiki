@@ -5,8 +5,7 @@ added our subnet and netmask, and well as the routers, domains and the range
 we then had to configure our firewall to allow dhcp requests
 firewall--cmd --add-service=dhcp --permanent
 after this we changed the ip on our wks01 to dynamic routing
-to change default lease time must go to 10.0.5.2 on wks01 and sign in
-go to dhcp server and change lease time
+to change default lease time edit dhcpd.conf file and add max and default lease time in conf file
 
 
 domain server
