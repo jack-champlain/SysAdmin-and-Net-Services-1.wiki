@@ -1,0 +1,1 @@
+You need to add DHCP tools to both AD02 and FS01 through server manager. When that is done you need to go to the DHCP tab and right click FS01. From there you will setup the IP, default gateway, Leases etc. When you've finished you need to switch off from static ip.
